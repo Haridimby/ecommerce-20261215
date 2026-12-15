@@ -9,8 +9,16 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
     $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
 });
 
+function page(string $vue, array $donnees = []): void
+{
+    Flight::render('partials/header', ['categories' => $donnees['categories'] ?? []], 'header');
+    Flight::render('partials/footer', [], 'footer');
+    Flight::render($vue, $donnees, 'contenu');
+    Flight::render('layout', ['titre' => $donnees['titre'] ?? 'Accueil']);
+}
+
 Flight::route('/', function (): void {
-    Flight::render('home', ['titre' => 'Accueil']);
+    page('home', ['titre' => 'Accueil']);
 });
 
 Flight::start();
