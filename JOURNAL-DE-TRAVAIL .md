@@ -70,8 +70,8 @@ Cocher `[x]` chaque case terminée, faire un commit à chaque case cochée (form
 | [x] | Table `categorie` (id, nom) dans `sql/schema.sql` | ETU004957|  fait | | |
 | [x] | Catégories de départ insérées : Men's, Women's, Kid's | ETU004957|  fait | | Apostrophes échappées : `'Men''s'` |
 | [x] | `liste_categories()` dans `app/models/categorie.php` |ETU004957 |  fait | | |
-| [ ] | `page()` transmet toujours `$categories` au header | | à faire | | |
-| [ ] | `partials/header.php` : menu en `foreach`, liens vers `/categorie/@id` | | à faire | | |
+| [x] | `page()` transmet toujours `$categories` au header | ETU004957| fait | | |
+| [x] | `partials/header.php` : menu en `foreach`, liens vers `/categorie/@id` |ETU004957 |  fait | | |
 | [ ] | Vérification : une 4e catégorie ajoutée en base apparaît dans le menu sans modifier le code | | à faire | | |
 
 #### Étape 2 : produits d'une catégorie (4 pts)
