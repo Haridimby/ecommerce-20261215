@@ -72,7 +72,7 @@ Cocher `[x]` chaque case terminée, faire un commit à chaque case cochée (form
 | [x] | `liste_categories()` dans `app/models/categorie.php` |ETU004957 |  fait | | |
 | [x] | `page()` transmet toujours `$categories` au header | ETU004957| fait | | |
 | [x] | `partials/header.php` : menu en `foreach`, liens vers `/categorie/@id` |ETU004957 |  fait | | |
-| [ ] | Vérification : une 4e catégorie ajoutée en base apparaît dans le menu sans modifier le code | | à faire | | |
+| [x] | Vérification : une 4e catégorie ajoutée en base apparaît dans le menu sans modifier le code |ETU004957 |  faiT | | |
 
 #### Étape 2 : produits d'une catégorie (4 pts)
 
