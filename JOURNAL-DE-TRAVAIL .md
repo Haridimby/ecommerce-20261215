@@ -59,6 +59,7 @@ Cocher `[x]` chaque case terminée, faire un commit à chaque case cochée (form
 | [ ] | `home.php` créé (bannière, sections de la page d'accueil) | | à faire | | |
 | [ ] | Fonction `page($vue, $donnees)` écrite ; l'accueil s'affiche avec le style complet | | à faire | | |
 | [ ] | Chemins corrigés : CSS, JS, images en `/assets/...`, liens `.html` remplacés par des routes | | à faire | | Sur `/produit/3`, un chemin relatif casse le style |
+| [x] | Premier point d'entrée : configuration FlightPHP, service PDO SQLite et route `/` vers `home` | Mikajy Valiiniavo | terminé | non commité | La page affiche le titre « Accueil » |
 | [ ] | Répartition des tâches et lecture complète du sujet | | à faire | | |
 
 #### Étape 1 : catégories (3 pts)
@@ -159,6 +160,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
+| 15/12/2026 | 15:22 | 16:14 | Mikajy Valiiniavo | 0.2.2 | Ajout du point d'entrée FlightPHP, de la connexion PDO SQLite enregistrée et de la route d'accueil | `public/index.php`, `app/views/home.php`, `data/.gitkeep` | non commité | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
