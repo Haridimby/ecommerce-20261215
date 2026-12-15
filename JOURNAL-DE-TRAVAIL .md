@@ -10,18 +10,18 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe |P19 |
+| Date du TD | 15/12/2026|
+| Dépôt Git (URL) |  https://github.com/Haridimby/ecommerce-20261215.git|
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant |https://github.com/Haridimby/ecommerce-20261215.git |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
+| 1 |RAKOTOMALALA |Haridimby Fortunat |Etu004957 | fortunatrakotomalala17@gmail.com | Haridimby|
 | 2 | | | | | |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
