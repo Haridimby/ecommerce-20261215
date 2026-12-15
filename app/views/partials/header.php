@@ -7,11 +7,13 @@
                         <img src="/assets/images/logo.png" alt="Hexashop">
                     </a>
                     <ul class="nav">
-                        <li><a href="/#top">Accueil</a></li>
-                        <li><a href="/#men">Men's</a></li>
-                        <li><a href="/#women">Women's</a></li>
-                        <li><a href="/#kids">Kid's</a></li>
-                        <li><a href="/#explore">Explore</a></li>
+                        <?php foreach ($categories as $categorie) { ?>
+                            <li class="scroll-to-section">
+                                <a href="/categorie/<?= $categorie['id'] ?>">
+                                    <?= htmlspecialchars($categorie['nom']) ?>
+                                </a>
+                            </li>
+                        <?php } ?>
                     </ul>
                     <a class="menu-trigger" href="#"><span>Menu</span></a>
                 </nav>
