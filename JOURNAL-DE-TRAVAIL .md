@@ -54,12 +54,12 @@ Cocher `[x]` chaque case terminée, faire un commit à chaque case cochée (form
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | à faire | | |
 | [ ] | FlightPHP installé (`composer require flightphp/core`), serveur lancé (`php -S localhost:8000 -t public`) | | à faire | | |
 | [ ] | Structure en place : `public/`, `app/views`, `app/models`, `data/`, `sql/` | | à faire | | |
-| [x] | Dossier `assets/` du template copié dans `public/assets/` | Mikajy Valiiniavo | terminé | non commité | |
-| [x] | `layout.php`, `partials/header.php`, `partials/footer.php` créés à partir de `index.html` | Mikajy Valiiniavo | terminé | non commité | |
-| [x] | `home.php` créé (bannière, sections de la page d'accueil) | Mikajy Valiiniavo | terminé | non commité | |
-| [x] | Fonction `page($vue, $donnees)` écrite ; l'accueil s'affiche avec le style complet | Mikajy Valiiniavo | terminé | non commité | |
-| [x] | Chemins corrigés : CSS, JS, images en `/assets/...`, liens `.html` remplacés par des routes | Mikajy Valiiniavo | terminé | non commité | Les chemins des vues sont absolus |
-| [x] | Premier point d'entrée : configuration FlightPHP, service PDO SQLite et route `/` vers `home` | Mikajy Valiiniavo | terminé | non commité | La page affiche le titre « Accueil » |
+| [x] | Dossier `assets/` du template copié dans `public/assets/` | Mikajy Valiiniavo | terminé | `e776ca1` | |
+| [x] | `layout.php`, `partials/header.php`, `partials/footer.php` créés à partir de `index.html` | Mikajy Valiiniavo | terminé | `e776ca1` | |
+| [x] | `home.php` créé (bannière, sections de la page d'accueil) | Mikajy Valiiniavo | terminé | `e776ca1` | |
+| [x] | Fonction `page($vue, $donnees)` écrite ; l'accueil s'affiche avec le style complet | Mikajy Valiiniavo | terminé | `e776ca1` | |
+| [x] | Chemins corrigés : CSS, JS, images en `/assets/...`, liens `.html` remplacés par des routes | Mikajy Valiiniavo | terminé | `e776ca1` | Les chemins des vues sont absolus |
+| [x] | Premier point d'entrée : configuration FlightPHP, service PDO SQLite et route `/` vers `home` | Mikajy Valiiniavo | terminé | `e776ca1` | La page affiche le titre « Accueil » |
 | [ ] | Répartition des tâches et lecture complète du sujet | | à faire | | |
 
 #### Étape 1 : catégories (3 pts)
@@ -161,7 +161,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 | 15/12/2026 | 15:22 | 16:14 | Mikajy Valiiniavo | 0.2.2 | Ajout du point d'entrée FlightPHP, de la connexion PDO SQLite enregistrée et de la route d'accueil | `public/index.php`, `app/views/home.php`, `data/.gitkeep` | non `66235ee` | OK |
-| 15/12/2026 | 16:22 | 16:29 | Mikajy Valiiniavo | 0.2.3 | Séparation du layout, du header, du footer et du contenu de l'accueil ; copie des assets et ajout de `page()` | `public/index.php`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `public/assets/` | non commité | OK |
+| 15/12/2026 | 16:22 | 16:29 | Mikajy Valiiniavo | 0.2.3 | Séparation du layout, du header, du footer et du contenu de l'accueil ; copie des assets et ajout de `page()` | `public/index.php`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `public/assets/` | `e776ca1` | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
