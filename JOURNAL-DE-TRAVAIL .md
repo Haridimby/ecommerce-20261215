@@ -67,7 +67,7 @@ Cocher `[x]` chaque case terminée, faire un commit à chaque case cochée (form
 | ✔ | Tâche | Qui | Statut | Commit | Remarque |
 |---|---|---|---|---|---|
 | [x] | Base SQLite `data/shop.db` créée |ETU004957 |  fait |creeation de base sqlight | |
-| [ ] | Table `categorie` (id, nom) dans `sql/schema.sql` | | à faire | | |
+| [x] | Table `categorie` (id, nom) dans `sql/schema.sql` | ETU004957|  fait | | |
 | [ ] | Catégories de départ insérées : Men's, Women's, Kid's | | à faire | | Apostrophes échappées : `'Men''s'` |
 | [ ] | `liste_categories()` dans `app/models/categorie.php` | | à faire | | |
 | [ ] | `page()` transmet toujours `$categories` au header | | à faire | | |
